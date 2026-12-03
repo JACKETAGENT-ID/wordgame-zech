@@ -1,0 +1,47 @@
+// Summit Ladder word list: common 4-letter English words, all lowercase.
+// Every ladder rung word lives here, plus many everyday words to explore with.
+export const WORDS = new Set(("able acid aged also area army away baby back bake ball band bank bare bark barn base bath beam bean bear beat beef beer been bell belt bend best bill bird bite blow blew blue boat body boil bold bolt bone book boot born boss both bowl bulk bull burn bush busy butt cake call calm came camp cane cape card care cart case cash cast cave cell cent chap char chat chef chew chin chip chop city clad clap claw clay clip club clue coal coat code coil coin cold colt come cone cook cool cope copy cord core cork corn cost cozy crab crew crop crow cube cure curl cute damp dare dark dart dash data date dawn dazed dead deal dear debt deck deed deer deep deer dell demo dent deny desk dial dice died diet dime dine ding dirt dish dive dock does dog doll dome done door dose dot dove down drag draw dream dress drew dried drift drill drink drip drop drum dry duck dude due dull dumb dump dust duty each earl earn earth ease east easy eat edge edit eggs else emit end era even ever every evil exact exam exit face fact fade fail fair fall fame fan far farm fast fate fear feat feed feel feet fell felt fence few field fierce fig fill film find fine fir fire firm first fish fist fit fix flag flame flap flat flee fleet flesh flew flex flip flow flu fly foam fog foil fold folk fond food fool foot for ford fore fork form fort found four free fresh friend frog from front frost fruit fuel full fun gain game gap garden gas gate gave gear gem gene get gift girl give glad glass gleam glide glow glue goal goat god gold golf gone good gore got grab grain gram grand grape graph grasp grass grave gray great green greet grid grief grin grip grit groan group grow grub guard guess guest guide guilt guitar gum gun guy habit hail hair half hall hand hang hard harm harp haste hat hate have hawk hay head heal heap hear heart heat heavy heel held hell help hen her herb herd here hero hid high hill hint hip his hit hobby hold hole holy home honest honey honor hook hope horn horse host hot hotel hour house how huge human hung hunt hurry hurt hut ice icon idea idle ill inch into iron island it item jam jar jaw jazz jean jet job join joke joy judge juice jump just keen keep kept key kick kid kill kind king kiss kit kite knee knew knife knit knock know lab lack lady laid lake lamb lamp land lane lap large last late laugh law lawn lay lazy lead leaf lean learn least leather leave led left leg lend lens less let liar lid lie life lift light like limb line link lion lip list lit live load loan lock log lone long look loom loop loose lord lose loss lost lot loud love low luck lump lunch lung mad made magic maid mail main make male mall man map march mark mask mass mast mat match mate math matter may meal mean meat meet melt memo men mend menu mere mess met metal meter mid might mild mile milk mill mind mine mint miss mist mix mode model moist mold mom money month mood moon moose mop more morn most moss moth mother mount mouse mouth move much mud mug mule mum mural muse mush music must mute myth nail name nap near neat neck need nest net never new news next nice nick night nine no nod noise none nor nose note now nude nut oak oar oath oat obey odd off oil old on once one only onto open opt or oral orbit ore our out oven over owe owl own pace pack page paid pain pair pale palm pan pane pant paper park part pass past pat path pay peace peach peak pear peep peek pen pep per pet phase phone photo pick pie piece pig pile pin pine pink pint pipe pit pitch pity place plain plan plane plant plate play plea please plot plug plum plus pocket poem poet point pole poll pond pool poor pop pork port pose post pot pound pour pow pout pram pray prep press pretty price pride prime print prior prize pro probe prod proof prop prose proud prove pry pub pull pulp pulse pump punch pure purple purse push put quad queen quick quiet quit quite quiz quote race rack rage raid rail rain raise ran range rank rant rap rare rate raw ray reach read ready real realm reap rear red redo reed reel refer reign rein relax relay rely remain reman rent rep reply rest rib rice rich rid ride ridge right ring riot rip rise risk river road roam roar roast robe rock rod role roll roof room root rope rose rosy rot rough round route row rub rude rug rule run rung rural rush rust rut sad safe saga sage said sail sale salt same sand sane sang sank sap sat save saw say scale scan scar scene scent school scoop scope score scout scrap screen screw sea seal seam search seat sec second secret see seed seek seem seen seep sell send sent set sew shade shake shall shame shape share sharp shave she shed sheep sheet shelf shell shield shift shine ship shirt shock shoe shop shore short shot should shout show shut shy sick side sigh sight sign silk sill silly sin since sing sink sir sit site six size skate ski skin skirt sky slab slack slam slap sled sleep sleet slid slim slip slit slope slot slow slug sly small smart smash smell smile smoke smooth snack snail snake snap snare snarl snatch sneak snow so soap sob sock soda sofa soft soil sold sole solid solo solve some son song soon sore sort soul sound soup sour south space span spare spark speak spear special speed spell spend spent spill spin spine split spoke spoon sport spot spray spread spring spur spy squad square squash stable stack staff stage stain stair stake stale stand star stare start state stay steak steal steam steel steep steer stem step stick stiff still sting stir stock stole stone stood stool stop store storm story stove straight strain strand strap straw stray stream street stress stretch strict stride strike string strip stroke strong stuck study stuff style sub such suck suds sue sugar suit sum sun sunny super sure surf surge survey swam swap swat sway swear sweat sweep sweet swell swift swim swing switch sword symbol sync tab table tack tail take tale talk tall tank tap tape target task taste tax tea teach team tear tech tell temp ten tend tent term test text than thank that thaw the their them then there these they thick thief thin thing think third this thor though thought three throat throw thumb thus tick tide tie tight tile till time tin tint tiny tip tire title to toast today toe toil told toll tomb tone tong tool tooth top tore torn toss total touch tough tour toward towel tower town toy trace track trade trail train trait trap travel tray tread treat tree trend trial tribe trick tried trim trip troop true trunk trust truth try tube tune turn tutor twig twin two type ugly uncle under unit until up upon upper upset urban urge us use used user usual vain vale valid value van vary vast vat vault veal veil vein vent verb very vet via vice view vine visit vital vivid vocal voice void volt vote vow wage wait wake walk wall wand want war ward warm warn warp was wash waste watch water wave wax way weak wealth wear web wed week weep weigh weird well west wet whale what wheat wheel when where which while whip white who whole why wide wife wild will win wind wine wing wink winter wipe wire wise wish with within without wolf woman won wonder wood wool word work world worm worn worry worth would wound wrap wrist write wrong yard year yell yes yet yield you young your youth zero zone zoom").split(" "));
+
+// One mountain = one climb. rungs: the intended word at each step + its clue.
+// frozen: the letter position (0-3) locked by ice on that rung — never the position that changes.
+export const MOUNTAINS = [
+  { name: "Foothill", start: "cold", target: "warm", par: 4,
+    rungs: [
+      { word: "cord", clue: "A rope", frozen: 0 },
+      { word: "word", clue: "A unit of speech", frozen: 3 },
+      { word: "ward", clue: "A hospital room", frozen: 2 },
+      { word: "warm", clue: "Not cold at all", frozen: 1 },
+    ] },
+  { name: "Pine Ridge", start: "snow", target: "free", par: 6,
+    rungs: [
+      { word: "slow", clue: "Not fast", frozen: 0 },
+      { word: "blow", clue: "What the wind does", frozen: 2 },
+      { word: "blew", clue: "The wind did it yesterday", frozen: 0 },
+      { word: "flew", clue: "Went through the air", frozen: 1 },
+      { word: "flee", clue: "Run away fast", frozen: 2 },
+      { word: "free", clue: "Costs nothing", frozen: 0 },
+    ] },
+  { name: "Mossy Crag", start: "fish", target: "moss", par: 4,
+    rungs: [
+      { word: "fist", clue: "A closed hand", frozen: 0 },
+      { word: "mist", clue: "Light fog", frozen: 2 },
+      { word: "most", clue: "The greatest amount", frozen: 3 },
+      { word: "moss", clue: "Soft green carpet on rocks", frozen: 1 },
+    ] },
+  { name: "Windy Ridge", start: "wind", target: "fall", par: 5,
+    rungs: [
+      { word: "wild", clue: "Untamed", frozen: 0 },
+      { word: "will", clue: "Determination", frozen: 1 },
+      { word: "well", clue: "In good health", frozen: 3 },
+      { word: "fell", clue: "Cut down a tree", frozen: 2 },
+      { word: "fall", clue: "Autumn, or a drop", frozen: 0 },
+    ] },
+  { name: "The Summit", start: "sand", target: "peak", par: 5,
+    rungs: [
+      { word: "send", clue: "Dispatch it", frozen: 3 },
+      { word: "seed", clue: "A plant's start", frozen: 0 },
+      { word: "seek", clue: "Look for it", frozen: 1 },
+      { word: "peek", clue: "A quick look", frozen: 2 },
+      { word: "peak", clue: "The mountain top!", frozen: 0 },
+    ] },
+];
